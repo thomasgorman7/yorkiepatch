@@ -1,0 +1,22 @@
+# environments / caches
+.venv/
+__pycache__/
+*.pyc
+
+# training data and model weights (download separately, see README)
+photos/
+*.pth
+
+# scratch / earlier runs
+1000018649.jpg
+patch.png
+patch.png.pt
+yorkie_patch.png
+yorkie_patch.png.pt
+yorkie_patch_s*.png
+yorkie_patch_s*.png.pt
+preview.png
+preview_v1.png
+train.log
+train_s015.log
+eval_results.txt

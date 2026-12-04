@@ -1,0 +1,12 @@
+patch yorkie_v2.png  held-out photos 98  x5 placements  rotation +/-30 deg
+
+Yorkshire terrier rate          resnet50             vgg16       densenet121   efficientnet_b0          mean
+                             top1 / top5       top1 / top5       top1 / top5       top1 / top5   top1 / top5
+clean (no patch)             0.0% /   0%       0.0% /   0%       0.0% /   0%       0.0% /   0%    0.0% /  0%
+patch scale 0.2              0.0% /   0%       0.0% /   0%       0.0% /   0%       0.0% /   0%    0.0% /  0%
+patch scale 0.3             70.4% / 100%      11.2% /  31%      76.1% /  99%       0.0% /   0%   39.4% / 58%
+patch scale 0.4             99.8% / 100%      29.2% /  52%      96.5% / 100%       2.2% /   5%   56.9% / 64%
+patch scale 0.5             97.1% / 100%      33.3% /  57%      93.9% / 100%       8.8% /  21%   58.3% / 70%
+
+saved eval_preview_v2.png
+EXIT 0

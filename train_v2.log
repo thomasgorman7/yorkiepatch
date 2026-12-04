@@ -1,0 +1,63 @@
+device: cuda
+ep 0 it 0 loss 9.032
+ep 0 it 20 loss 6.329
+ep 0 it 40 loss 5.894
+== epoch 0 held-out top-1 'Yorkshire terrier': resnet50 0%, densenet121 16%
+ep 1 it 0 loss 5.004
+ep 1 it 20 loss 3.045
+ep 1 it 40 loss 1.980
+== epoch 1 held-out top-1 'Yorkshire terrier': resnet50 51%, densenet121 80%
+ep 2 it 0 loss 2.113
+ep 2 it 20 loss 1.706
+ep 2 it 40 loss 1.507
+== epoch 2 held-out top-1 'Yorkshire terrier': resnet50 70%, densenet121 89%
+ep 3 it 0 loss 1.442
+ep 3 it 20 loss 1.398
+ep 3 it 40 loss 1.139
+== epoch 3 held-out top-1 'Yorkshire terrier': resnet50 77%, densenet121 89%
+ep 4 it 0 loss 1.162
+ep 4 it 20 loss 1.370
+ep 4 it 40 loss 1.295
+== epoch 4 held-out top-1 'Yorkshire terrier': resnet50 83%, densenet121 91%
+ep 5 it 0 loss 1.230
+ep 5 it 20 loss 1.036
+ep 5 it 40 loss 1.238
+== epoch 5 held-out top-1 'Yorkshire terrier': resnet50 90%, densenet121 94%
+ep 6 it 0 loss 0.734
+ep 6 it 20 loss 0.915
+ep 6 it 40 loss 1.251
+== epoch 6 held-out top-1 'Yorkshire terrier': resnet50 86%, densenet121 94%
+ep 7 it 0 loss 0.843
+ep 7 it 20 loss 1.291
+ep 7 it 40 loss 0.720
+== epoch 7 held-out top-1 'Yorkshire terrier': resnet50 93%, densenet121 88%
+ep 8 it 0 loss 0.667
+ep 8 it 20 loss 0.796
+ep 8 it 40 loss 0.731
+== epoch 8 held-out top-1 'Yorkshire terrier': resnet50 90%, densenet121 91%
+ep 9 it 0 loss 0.940
+ep 9 it 20 loss 0.628
+ep 9 it 40 loss 0.559
+== epoch 9 held-out top-1 'Yorkshire terrier': resnet50 95%, densenet121 95%
+ep 10 it 0 loss 0.920
+ep 10 it 20 loss 0.567
+ep 10 it 40 loss 0.674
+== epoch 10 held-out top-1 'Yorkshire terrier': resnet50 95%, densenet121 91%
+ep 11 it 0 loss 0.682
+ep 11 it 20 loss 0.738
+ep 11 it 40 loss 0.665
+== epoch 11 held-out top-1 'Yorkshire terrier': resnet50 95%, densenet121 91%
+ep 12 it 0 loss 0.730
+ep 12 it 20 loss 0.752
+ep 12 it 40 loss 0.801
+== epoch 12 held-out top-1 'Yorkshire terrier': resnet50 96%, densenet121 95%
+ep 13 it 0 loss 0.615
+ep 13 it 20 loss 0.731
+ep 13 it 40 loss 0.660
+== epoch 13 held-out top-1 'Yorkshire terrier': resnet50 93%, densenet121 96%
+ep 14 it 0 loss 0.607
+ep 14 it 20 loss 0.515
+ep 14 it 40 loss 0.789
+== epoch 14 held-out top-1 'Yorkshire terrier': resnet50 99%, densenet121 93%
+saved yorkie_v2.png
+EXIT 0
